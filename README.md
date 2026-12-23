@@ -97,6 +97,6 @@ The [demo scenes](src/demo.rs) provide sample data to the same [views](src/ui.rs
 
 ## License
 
-Theia's original code is available under the [BSD Zero Clause License (0BSD)](LICENSE). You can use, modify and distribute it for any purpose, including commercially, without an attribution requirement.
+Theia's original code is available under the [MIT License](LICENSE). You can use, modify and distribute it commercially. Include the copyright and license notices in copies or substantial portions of the software.
 
 See [third-party notices](THIRD_PARTY_NOTICES.md) for the licenses covering dependencies, fonts and models.
