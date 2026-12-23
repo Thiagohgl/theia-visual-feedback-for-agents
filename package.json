@@ -1,5 +1,6 @@
 {
   "name": "theia-design",
+  "license": "0BSD",
   "private": true,
   "description": "Optional OpenPencil theme exporter for Theia",
   "scripts": {

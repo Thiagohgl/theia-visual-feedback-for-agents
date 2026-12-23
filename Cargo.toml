@@ -2,6 +2,7 @@
 name = "theia"
 version = "0.2.0"
 edition = "2024"
+license = "0BSD"
 
 [dependencies]
 theia-capture = { path = "capture" }

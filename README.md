@@ -94,3 +94,9 @@ cargo run --features demo -- --scene review2 --snap review.png --scale 1
 ```
 
 The [demo scenes](src/demo.rs) provide sample data to the same [views](src/ui.rs) as the installed app.
+
+## License
+
+Theia's original code is available under the [BSD Zero Clause License (0BSD)](LICENSE). You can use, modify and distribute it for any purpose, including commercially, without an attribution requirement.
+
+See [third-party notices](THIRD_PARTY_NOTICES.md) for the licenses covering dependencies, fonts and models.
