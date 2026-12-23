@@ -1,0 +1,13 @@
+[package]
+name = "theia-share"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+arboard = { version = "3.7", default-features = false, features = ["wayland-data-control"] }
+dirs = "7"
+image = { version = "0.25", default-features = false, features = ["png"] }
+same-file = "1"
+tempfile = "3.27"

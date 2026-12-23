@@ -1,0 +1,24 @@
+[package]
+name = "theia"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+theia-capture = { path = "capture" }
+theia-share = { path = "share" }
+theia-speech = { path = "speech" }
+rune = { git = "https://github.com/anomalyco/rune", rev = "d28caf0a0972cf0a2713f1cb113abaee6f82ee77" }
+image = { version = "0.25", default-features = false, features = ["png"] }
+global-hotkey = "0.7"
+
+[profile.dev]
+debug = 0
+
+[features]
+demo = []
+
+[workspace]
+members = ["speech","capture","share"]
+
+[profile.release]
+strip = "symbols"

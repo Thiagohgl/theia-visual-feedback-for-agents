@@ -1,0 +1,43 @@
+name: Architecture
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  strict:
+    name: Strict AEL checks for each commit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install AEL
+        run: |
+          set -euo pipefail
+          curl -fsSL https://ael.sh | AEL_VERSION=0.3.0 sh
+      - name: Check every commit
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          AFTER: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$BEFORE" || "$BEFORE" =~ ^0+$ ]] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            range=$AFTER
+          else
+            range="$BEFORE..$AFTER"
+          fi
+          git rev-list --reverse "$range" > "$RUNNER_TEMP/commits"
+          # A branch reset to an ancestor has an empty range. Still check its tip.
+          if [[ ! -s "$RUNNER_TEMP/commits" ]]; then
+            echo "$AFTER" > "$RUNNER_TEMP/commits"
+          fi
+          status=0
+          while read -r sha; do
+            echo "::group::Checking $sha"
+            if ! sh scripts/check-ael.sh --commit "$sha" </dev/null; then
+              echo "::error::Strict AEL check failed for $sha"
+              status=1
+            fi
+            echo "::endgroup::"
+          done < "$RUNNER_TEMP/commits"
+          exit "$status"

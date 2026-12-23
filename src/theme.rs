@@ -1,0 +1,21 @@
+// Generated from design/Theia.fig by npm run design:sync
+pub const BG: &str = "#f7fafc";
+pub const PANEL: &str = "#ffffff";
+pub const INK: &str = "#233d72";
+pub const MUTED: &str = "#4f6479";
+pub const ACCENT: &str = "#233d72";
+pub const LINE: &str = "#b7cbdc";
+pub const SOFT: &str = "#e1edf7";
+pub const DANGER: &str = "#8f3944";
+pub const GOLD: &str = "#b48a46";
+pub const RADIUS: f32 = 16.00;
+pub const SIDEBAR_WIDTH: f32 = 252.00;
+pub const TOOLBAR_GAP: f32 = 8.00;
+pub const CONTROL_HEIGHT: f32 = 44.00;
+pub const BODY_SIZE: f32 = 14.00;
+pub const START: &str = "Start recording";
+pub const NEW: &str = "New recording";
+pub const EXPORT: &str = "Export files";
+pub const NOTES: &str = "Copy notes";
+pub const IMAGES: &str = "Copy screenshots";
+pub const FEEDBACK: &str = "Copy feedback";

@@ -1,0 +1,15 @@
+.DS_Store
+/build/
+*.app/
+*.p12
+*.key
+*.pem
+.venv/
+__pycache__/
+Recordings/
+node_modules/
+dist/
+*.log
+*.webm
+.env
+target/

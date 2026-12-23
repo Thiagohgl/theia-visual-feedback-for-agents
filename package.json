@@ -1,0 +1,12 @@
+{
+  "name": "theia-design",
+  "private": true,
+  "description": "Optional OpenPencil theme exporter for Theia",
+  "scripts": {
+    "design:sync": "node design/export-tokens.mjs",
+    "design:check": "node design/export-tokens.mjs --check"
+  },
+  "devDependencies": {
+    "@open-pencil/cli": "0.18.0"
+  }
+}

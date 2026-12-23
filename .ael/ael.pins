@@ -1,0 +1,266 @@
+{
+  "entities": {
+    "invariant.annotation_undo": {
+      "verifier_symbols": {
+        "crate::marks::tests::arrow_has_two_wings_and_undo_restores_the_underlying_image": {
+          "file": "src/marks.rs",
+          "signature_hash": "57ee518b7795fb829cf221f90fa0a49c325fd264d9d6df52bee317e4dabc989d",
+          "body_hash": "fef8d7aeff6e30a6d7f69f6242e4e2727159b10fa6910930592c21f467b67171"
+        },
+        "crate::marks::tests::pen_preserves_path_and_pointer_leaves_it_alone": {
+          "file": "src/marks.rs",
+          "signature_hash": "459a3c5035bf23d6480f51231e19f8d26b41b924caf038ccc0c3b9e12a43c827",
+          "body_hash": "a24b3e8e9f571d6067c489f9bdab3d2c7647ef44e82eaa2038c09ebafc40d90e"
+        }
+      }
+    },
+    "invariant.cleanup_scope": {
+      "verifier_symbols": {
+        "share::src::tests::cleanup_preserves_exports": {
+          "file": "share/src/tests.rs",
+          "signature_hash": "a2c2617864400ee0065b55629d45b2719a8d714677ed373ad4e6f9b031135c34",
+          "body_hash": "f16edcb06defef6d7cf729f6ae4d10a563c4e6c7358abc07631dc9953275c21a"
+        },
+        "share::src::tests::cleanup_rejects_symlinks": {
+          "file": "share/src/tests.rs",
+          "signature_hash": "805f67d04f6ee96ee543b1d6378d2ecd316b1fbc7150a19fa56ac19b400b78b7",
+          "body_hash": "9075dd4e71db4bab6a1af4de2e140c1ad14fd7d2a5973ee5d2a6983adc434c7d"
+        }
+      }
+    },
+    "invariant.file_order": {
+      "verifier_symbols": {
+        "share::src::tests::copies_ordered_files": {
+          "file": "share/src/tests.rs",
+          "signature_hash": "a6678e8c86a88078670e98710069549a92803ec5185c849efcaab85e4c2575d2",
+          "body_hash": "fe2fd4d8765a20457ff441dc9be3426bcdbd55be425464d4da92bd588df4cbcd"
+        },
+        "share::src::tests::invalid_batch_does_not_copy": {
+          "file": "share/src/tests.rs",
+          "signature_hash": "51bacf0d03155381ac6ac54dff66c0ab794438d8ebd854028e447c8612383970",
+          "body_hash": "dc87d4b650b3fbcb2e901b6169de2c00cf911f87f4ff19e92e11309bb0975786"
+        }
+      }
+    },
+    "invariant.one_point": {
+      "verifier_symbols": {
+        "capture::src::lib::tests::consecutive_points_do_not_share_samples": {
+          "file": "capture/src/lib.rs",
+          "signature_hash": "dc386769b0b57943873559158916409dc1e8b8448e8ffaeb5a29442ab5ef3302",
+          "body_hash": "30a746155a386d92db41dd9521b43088f002877503f16491da216f48c4fda6a1"
+        },
+        "capture::src::lib::tests::resampling_preserves_duration": {
+          "file": "capture/src/lib.rs",
+          "signature_hash": "23c62e8d92514ca66bab0f76747ebeae6c04f978790191e5a9b027fb22d7ea76",
+          "body_hash": "b093c9275d2755301593d7928133957c8c8b0fef42d2e3d022fd99a38b6dbad8"
+        },
+        "capture::src::lib::tests::stereo_becomes_mono": {
+          "file": "capture/src/lib.rs",
+          "signature_hash": "6e316cbc7714835da00c56c4308c9b7fc0179fd7ae81a00f941b650b4d000e7e",
+          "body_hash": "1b1d2bb328e95178115ff655e992ffa08a7fa41f17eccc5ba9165ba10ad3159a"
+        }
+      }
+    },
+    "invariant.point_boundary": {
+      "verifier_symbols": {
+        "crate::tests::captures_bind_audio_marks_and_notes_to_the_same_point": {
+          "file": "src/main.rs",
+          "signature_hash": "5791a8a7855252e45ef2cfec6c642078203e03350e19c71ebe8d69a14d3b95ba",
+          "body_hash": "0577192f6f488c96f90023105c6e0a3e836a304353c51012c485b67ffeded383"
+        }
+      }
+    },
+    "invariant.point_identity": {
+      "verifier_symbols": {
+        "share::src::tests::notes_match_images": {
+          "file": "share/src/tests.rs",
+          "signature_hash": "a30506db4a88055d4c05631cfef75ffff1dd102d252d8812806d454852f7a988",
+          "body_hash": "0e1997516e10e6ce753c614226337614e8315ebf39d7bc6689f0e5389e7d190f"
+        }
+      }
+    },
+    "invariant.speech_gate": {
+      "verifier_symbols": {
+        "speech::src::lib::tests::recognizes_demo_speech": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "388f106c19278f706a1aec6cdc52ec4e7430344c555aeaa41e1f67c990306a27",
+          "body_hash": "173903dfded47f2b6a8f11ddad83d71c29ab32210d709862f5c8ecc3965bea9a"
+        },
+        "speech::src::lib::tests::silence_skips_whisper": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "87943e134d968ab86afaca1c47bff12df4cdc1b5df2ef88886e6dd813daaf222",
+          "body_hash": "4055b88b9c674a73d6f4c2cca13c8b7fa9429ece91cdad696649172e151cb79c"
+        }
+      }
+    },
+    "invariant.verified_model": {
+      "verifier_symbols": {
+        "speech::src::lib::tests::rejects_partial_model": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "b6bb16c3f962dacfdc610d221674d89feb53222f2718c3956cec3af09de4741a",
+          "body_hash": "d55f1bbb5a136e22a71ab39249983383f0968e1de4ffbc39df34cddac8659e0c"
+        }
+      }
+    },
+    "component.app": {
+      "signatures": {
+        "crate::State::finish_point": {
+          "file": "src/main.rs",
+          "signature_hash": "ec2fffa59b57383c13f704bbb551acab1225769f1cb4acf107dc325be8a3824b"
+        },
+        "crate::State::save_frame": {
+          "file": "src/main.rs",
+          "signature_hash": "fd5bfcdb6dc6a9d8abe698a2915ac82b0a1dcf5c2d30791672de8daad499bcad"
+        },
+        "crate::State::share": {
+          "file": "src/main.rs",
+          "signature_hash": "37552231aac4677e640e6a52b89d57b7c55aa25e7cc23baeeb4d91c2180a3066"
+        },
+        "crate::State::start": {
+          "file": "src/main.rs",
+          "signature_hash": "8488a9d31ba84b34a600f53336228d36da2a1ce4f0da3431ab34c964e1dc848f"
+        },
+        "crate::main": {
+          "file": "src/main.rs",
+          "signature_hash": "97297bd3045b7bc353338cf2ca642334fa4497e2d816c6e7c1e3fca32489f4e5"
+        },
+        "crate::poll": {
+          "file": "src/main.rs",
+          "signature_hash": "93a3882ecf0f477dbde36e219fec01e403fdcb295054c628a4daa05663e40af0"
+        }
+      }
+    },
+    "component.capture": {
+      "signatures": {
+        "capture::src::desktop::screen": {
+          "file": "capture/src/desktop.rs",
+          "signature_hash": "3ac0a14f0a2a3207adc08fc230ffc289ef66c2e09c90c86bd94587c31a0deb85"
+        },
+        "capture::src::lib::Mic::start": {
+          "file": "capture/src/lib.rs",
+          "signature_hash": "0ff04a86b73b90c7ff3cc07fbd303dd331620e04c1d7a4992b40d92366411ba9"
+        },
+        "capture::src::lib::Mic::take": {
+          "file": "capture/src/lib.rs",
+          "signature_hash": "6338943fe948a68a11d1d322f76105fb2f0adbd118b89531087ad6ebc73333a3"
+        },
+        "capture::src::macos::screen": {
+          "file": "capture/src/macos.rs",
+          "signature_hash": "3ac0a14f0a2a3207adc08fc230ffc289ef66c2e09c90c86bd94587c31a0deb85"
+        }
+      }
+    },
+    "component.marks": {
+      "signatures": {
+        "crate::marks::Marks::paint": {
+          "file": "src/marks.rs",
+          "signature_hash": "e1b1f050e6ddf4d4358a9650659cb0023c1b3f7c86d7d3d11359b7f2aae28336"
+        },
+        "crate::marks::Marks::undo": {
+          "file": "src/marks.rs",
+          "signature_hash": "6a4debad07e971b913d96324a0f253a7b2aa5965cf62d7fa0664d03b169ab15c"
+        }
+      }
+    },
+    "component.share": {
+      "signatures": {
+        "share::src::lib::Point": {
+          "file": "share/src/lib.rs",
+          "signature_hash": "b7cdb8714894beabe275f076b3f01eb3129f65e07b27564144bd94dd73957b78"
+        },
+        "share::src::lib::Store::export": {
+          "file": "share/src/lib.rs",
+          "signature_hash": "5cea2097e7ef4216f806d18a3d1784b765c09c37c5c2b416577c3e9ba3bf811f"
+        },
+        "share::src::lib::clear": {
+          "file": "share/src/lib.rs",
+          "signature_hash": "1c61b9a1a0ea6dc3750bd043610effecd3fdaea4782c31fcab19cace6fcffb3f"
+        },
+        "share::src::lib::format_notes": {
+          "file": "share/src/lib.rs",
+          "signature_hash": "00f378bf59079b64cce8e2afb57a5ccd17f202a58da90b60a4060d4f1a76a768"
+        },
+        "share::src::lib::share": {
+          "file": "share/src/lib.rs",
+          "signature_hash": "101ff28a25c86f6626868ed904335be19dab549e9275582ccad4b76fff6553fe"
+        }
+      }
+    },
+    "component.speech": {
+      "signatures": {
+        "speech::src::lib::prepare": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "a0ea18be71ae63608087a03fd628ff57c59be6f7f359e34f49091d0e96e68d5d"
+        },
+        "speech::src::lib::transcribe": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "a6f231dea88e2a657612497f5deea0ac0640b7dc6dacfea008d7124153e5b94f"
+        },
+        "speech::src::lib::verified": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "956e0c5469812cb3df8beed0562ebf95af508fde4a3d981bdf083f016428b151"
+        },
+        "speech::src::lib::voiced_audio": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "48ace3b34d0ecb93b2dc2a3a7c6e54de9eb51169cf551981c84af1d78cd718ce"
+        }
+      }
+    },
+    "component.ui": {
+      "signatures": {
+        "crate::ui::view": {
+          "file": "src/ui.rs",
+          "signature_hash": "9ff13b2a8a7d07d112f217234b572258c4f836c1cb4e88e9124d7f6bee2a964f"
+        }
+      }
+    },
+    "operation.app::finish_point": {
+      "signatures": {
+        "crate::State::finish_point": {
+          "file": "src/main.rs",
+          "signature_hash": "ec2fffa59b57383c13f704bbb551acab1225769f1cb4acf107dc325be8a3824b"
+        },
+        "crate::State::save_frame": {
+          "file": "src/main.rs",
+          "signature_hash": "fd5bfcdb6dc6a9d8abe698a2915ac82b0a1dcf5c2d30791672de8daad499bcad"
+        }
+      }
+    },
+    "operation.capture::take": {
+      "signatures": {
+        "capture::src::lib::Mic::take": {
+          "file": "capture/src/lib.rs",
+          "signature_hash": "6338943fe948a68a11d1d322f76105fb2f0adbd118b89531087ad6ebc73333a3"
+        }
+      }
+    },
+    "operation.share::clear": {
+      "signatures": {
+        "share::src::lib::clear": {
+          "file": "share/src/lib.rs",
+          "signature_hash": "1c61b9a1a0ea6dc3750bd043610effecd3fdaea4782c31fcab19cace6fcffb3f"
+        }
+      }
+    },
+    "operation.share::publish": {
+      "signatures": {
+        "share::src::lib::share": {
+          "file": "share/src/lib.rs",
+          "signature_hash": "101ff28a25c86f6626868ed904335be19dab549e9275582ccad4b76fff6553fe"
+        }
+      }
+    },
+    "operation.speech::decode": {
+      "signatures": {
+        "speech::src::lib::transcribe": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "a6f231dea88e2a657612497f5deea0ac0640b7dc6dacfea008d7124153e5b94f"
+        },
+        "speech::src::lib::voiced_audio": {
+          "file": "speech/src/lib.rs",
+          "signature_hash": "48ace3b34d0ecb93b2dc2a3a7c6e54de9eb51169cf551981c84af1d78cd718ce"
+        }
+      }
+    }
+  }
+}
