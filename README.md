@@ -8,9 +8,9 @@
 
 Draw on your screen and describe the changes you want your AI coding agent to make. Theia gives each point a timestamp, an editable note and a numbered screenshot. **Copy feedback** puts the Markdown file and all the PNGs on the clipboard together.
 
-[Watch the narrated walkthrough (27 seconds, English captions)](docs/theia.mp4)
+https://github.com/user-attachments/assets/80cfd2d1-3f66-4e58-bd65-216822c27534
 
-[![Draw a box, dictate a change, press Space for the next point, then copy both screenshots and notes.](docs/demo.gif)](docs/theia.mp4)
+Unmute for narration. [Download the 27-second video](docs/theia.mp4) · [View the captioned GIF](docs/demo.gif)
 
 ## Record a review
 
